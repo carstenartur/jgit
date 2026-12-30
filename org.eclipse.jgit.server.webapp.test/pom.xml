@@ -17,7 +17,7 @@
   <parent>
     <groupId>org.eclipse.jgit</groupId>
     <artifactId>org.eclipse.jgit-parent</artifactId>
-    <version>7.6.0-SNAPSHOT</version>
+    <version>7.8.0-SNAPSHOT</version>
   </parent>
 
   <artifactId>org.eclipse.jgit.server.webapp.test</artifactId>
@@ -175,6 +175,22 @@
     </testResources>
 
     <plugins>
+      <!-- This test-only module has neither an OSGi manifest nor OSGI-INF.
+           Avoid constructing Ant's dependency properties for these empty
+           tasks while the reactor is resolving the Hibernate test JAR. -->
+      <plugin>
+        <artifactId>maven-antrun-plugin</artifactId>
+        <executions>
+          <execution>
+            <id>translate-qualifier</id>
+            <phase>none</phase>
+          </execution>
+          <execution>
+            <id>copy-osgi</id>
+            <phase>none</phase>
+          </execution>
+        </executions>
+      </plugin>
       <plugin>
         <artifactId>maven-surefire-plugin</artifactId>
         <configuration>
