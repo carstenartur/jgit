@@ -17,7 +17,7 @@
   <parent>
     <groupId>org.eclipse.jgit</groupId>
     <artifactId>org.eclipse.jgit-parent</artifactId>
-    <version>7.6.0-SNAPSHOT</version>
+    <version>7.8.0-SNAPSHOT</version>
   </parent>
 
   <artifactId>org.eclipse.jgit.storage.hibernate.test</artifactId>
@@ -34,7 +34,7 @@
     <h2-version>2.3.232</h2-version>
     <hsqldb-version>2.7.4</hsqldb-version>
     <testcontainers-version>1.20.4</testcontainers-version>
-    <postgresql-driver-version>42.7.4</postgresql-driver-version>
+    <postgresql-driver-version>42.7.11</postgresql-driver-version>
     <mysql-driver-version>8.3.0</mysql-driver-version>
     <mariadb-driver-version>3.5.1</mariadb-driver-version>
     <mssql-driver-version>12.8.2.jre11</mssql-driver-version>
